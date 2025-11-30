@@ -67,4 +67,4 @@ Truy cập trình duyệt tại địa chỉ: `http://localhost:3000` (hoặc c�
 
 ## 🔒 Lưu ý về bảo mật
 
-Dự án này sử dụng API Key trực tiếp ở phía client (trong file `services/geminiService.ts`) để demo (thông qua `process.env.API_KEY`). Trong môi trường Production thực tế, bạn nên gọi API thông qua một Backend Proxy server để bảo vệ API Key.
+Dự án này sử dụng API Key trực tiếp ở phía client (trong file `services/geminiService.ts`) để demo (thông qua `process.env.API_KEY`). Trong môi trường Production thực tế, bạn nên gọi API thông qua một Backend Proxy server để bảo vệ API Key.# Portfolio
